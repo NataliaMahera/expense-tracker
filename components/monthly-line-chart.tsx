@@ -55,7 +55,12 @@ export default function MonthlyLineChart({ data }: Props) {
           <LineChart data={sliced} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
             <CartesianGrid strokeDasharray='3 3' className='stroke-zinc-200 dark:stroke-zinc-800' />
             <XAxis dataKey='month' tickLine={false} axisLine={false} tickFormatter={formatMonthLabel} />
-            <YAxis tickLine={false} axisLine={false} tickFormatter={(v) => formatCurrencyWith(Number(v), currency)} />
+            <YAxis
+              width={72}
+              tickLine={false}
+              axisLine={false}
+              tickFormatter={(v) => formatCurrencyWith(Number(v), currency, 0)}
+            />
             <Tooltip
               formatter={(value) => formatCurrencyWith(Number(value), currency)}
               labelFormatter={(label) => formatMonthLabel(String(label))}

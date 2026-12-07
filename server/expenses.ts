@@ -2,6 +2,7 @@ import "server-only"
 
 import { Expense } from "@prisma/client"
 import prisma from "@/lib/prisma"
+import { fillMonths } from "@/lib/months"
 
 export async function getExpenses(): Promise<Expense[]> {
   const expenses = await prisma.expense.findMany({ orderBy: { createdAt: 'desc' } })
@@ -28,7 +29,8 @@ export async function getMonthlyTotals(): Promise<Array<{ month: string; total: 
     GROUP BY 1
     ORDER BY 1
   `
-  return rows
+  // Months without expenses have no row; the chart needs them as zeros.
+  return fillMonths(rows, 12)
 }
 
 export async function updateExpense(id: string, data: { title: string; amount: number }): Promise<Expense> {
