@@ -1,5 +1,7 @@
 # Expense Tracker
 
+[![CI](https://github.com/NataliaMahera/expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/NataliaMahera/expense-tracker/actions/workflows/ci.yml)
+
 A full-stack expense tracker: add, edit and delete expenses, and see monthly totals that Postgres aggregates for you.
 
 **[Live demo](https://expense-tracker-iota-five-19.vercel.app)**
@@ -16,7 +18,7 @@ A full-stack expense tracker: add, edit and delete expenses, and see monthly tot
 
 ## Stack
 
-Next.js 15 (App Router, Server Actions) · React 19 · TypeScript · Prisma · Neon serverless Postgres · Tailwind CSS · Radix UI · React Hook Form · Zod · Recharts
+Next.js 15 (App Router, Server Actions) · React 19 · TypeScript · Prisma · Neon serverless Postgres · Tailwind CSS · Radix UI · React Hook Form · Zod · Recharts · Vitest
 
 ## How it works
 
@@ -32,3 +34,5 @@ cp .env.example .env   # set DATABASE_URL to your Neon connection string
 pnpm prisma migrate deploy
 pnpm dev
 ```
+
+Run the tests with `pnpm test`. CI runs lint, type-check and tests on every push.
