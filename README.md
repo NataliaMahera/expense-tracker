@@ -32,5 +32,3 @@ cp .env.example .env   # set DATABASE_URL to your Neon connection string
 pnpm prisma migrate deploy
 pnpm dev
 ```
-
-Open http://localhost:3000.
