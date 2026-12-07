@@ -4,7 +4,7 @@ import { Expense } from "@prisma/client"
 import prisma from "@/lib/prisma"
 
 export async function getExpenses(): Promise<Expense[]> {
-  const expenses = await prisma.expense.findMany()
+  const expenses = await prisma.expense.findMany({ orderBy: { createdAt: 'desc' } })
   return expenses
 }
 

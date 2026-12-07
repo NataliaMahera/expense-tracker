@@ -26,8 +26,8 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Next Shadcn Template',
-  description: 'NextJs template with shadcn/ui'
+  title: 'Expense Tracker',
+  description: 'Track expenses and see monthly totals. Built with Next.js 15, Prisma and Neon Postgres.'
 }
 
 export default function RootLayout({

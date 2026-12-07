@@ -24,7 +24,7 @@ export default function Header() {
             <ul className='flex flex-col gap-3 text-sm'>
               <li className='font-sans text-2xl'>
                 <SheetClose asChild>
-                  <Link href='/'>next</Link>
+                  <Link href='/'>Expense Tracker</Link>
                 </SheetClose>
               </li>
             </ul>
@@ -33,7 +33,7 @@ export default function Header() {
 
         <ul className='hidden items-center gap-14 text-sm font-medium sm:flex'>
           <li className='font-serif text-lg font-bold'>
-            <Link href='/'>next</Link>
+            <Link href='/'>Expense Tracker</Link>
           </li>
         </ul>
 
